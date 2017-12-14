@@ -5,9 +5,13 @@ Options have a number of key features that make them attractive in our case: the
 NuShare options will be granted in the following amounts:
 
 Phoenix 5200 voting NSR (52 million NSR)
+
 Esko Esko 2800 voting NSR (28 million NSR)
+
 Woolly_Sammoth 1600 voting NSR (16 million NSR)
-Mike 1200 voting NSR (12 million NSR
+
+Mike 1200 voting NSR (12 million NSR)
+
 Cybnate 600 voting NSR (6 milllion NSR)
 
 Options will vest over a 4 year period, 25% per year each December 4th. Options will expire December 3rd, 2022. To remain eligible for the them, full time workers Esko and Woolly_Sammoth must bill at least 300 hours each quarter. Mike and myself must bill at least 60 hours each quarter to remain eligible. Cybnate must continue to actively build and support NuDroid, or bill at least 60 hours per quarter.
