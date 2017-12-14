@@ -10,7 +10,7 @@ Esko Esko 2800 voting NSR (28 million NSR)
 
 Woolly_Sammoth 1600 voting NSR (16 million NSR)
 
-Mike 1200 voting NSR (12 million NSR)
+Mike Witrant 1200 voting NSR (12 million NSR)
 
 Cybnate 600 voting NSR (6 milllion NSR)
 
