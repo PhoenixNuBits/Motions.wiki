@@ -1,0 +1,3 @@
+In order for NuBits to be seen more we need to get marketing in any degree more than today. Let’s get it started with an investment of $8,000 for 6 months in a specialist of securing press coverage (online, print, TV, and radio).
+
+Passing of this motion authorizes Esko to enter an agreement for marketing of NuBits and NuShares for the amount 8,000 USD paid with the assistance of Liquidity Operations.
